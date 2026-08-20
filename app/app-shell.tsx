@@ -24,7 +24,7 @@ export function AppShell({ children, mainLabel = "Page content", sidebar, sideba
         <section className={styles.main} aria-label={mainLabel}>
           <div className={styles.content}>{children}</div>
           <footer className={styles.footer}>
-            <p>DNS Tools is open-source software built by <a href="https://version127.com/dns-tools" rel="noreferrer">Version127</a>.</p>
+            <p>DNS Tools is open-source software built by <a href="https://stack127.com/dns-tools" rel="noreferrer">stack127</a>.</p>
           </footer>
         </section>
       </section>

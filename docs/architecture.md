@@ -2,7 +2,7 @@
 
 DNS Tools is one Next.js application with seven focused pages and seven matching server routes. There is no database and no lookup-history service.
 
-The application owns its domain root. `/` is the DNS Tools hub, and every tool uses a flat route such as `/dns-lookup` or `/dnssec-checker`. The older `/dns-tools` and `/dns-tools/<tool>` forms permanently redirect to the flat locations. The hosted Version127 website keeps its separate `/dns-tools/<tool>` namespace.
+The application owns its domain root. `/` is the DNS Tools hub, and every tool uses a flat route such as `/dns-lookup` or `/dnssec-checker`. The older `/dns-tools` and `/dns-tools/<tool>` forms permanently redirect to the flat locations. The hosted stack127 website keeps its separate `/dns-tools/<tool>` namespace.
 
 ## Request path
 
@@ -30,7 +30,7 @@ The application owns its domain root. `/` is the DNS Tools hub, and every tool u
 - `tests/pages/<tool>/` contains the browser contract owned by one tool.
 - `tests/shared/` contains behavior that genuinely protects several tools or the whole repository.
 
-The top bar contains the Version127 logo and the DNS Tools product name. Version127 attribution appears in the footer, so it is not repeated as a separate top-bar link.
+The top bar contains the stack127 logo and the DNS Tools product name. stack127 attribution appears in the footer, so it is not repeated as a separate top-bar link.
 
 Result findings and information boxes use neutral full borders or natural spacing. They never use a colored line along the left edge. Neutral connector lines remain only where they show a real sequence or validation chain.
 
@@ -50,11 +50,11 @@ UDP is tried first. A truncated reply is retried over TCP. Response IDs must mat
 
 Results are not stored. The only mutable server state is the rate-limit map inside one Node process. That is appropriate for a small self-hosted instance. Multiple replicas need a shared limit at the reverse proxy or a future shared rate-limit adapter.
 
-## Version127 synchronization
+## stack127 synchronization
 
-This public repository is maintained from the private Version127 application tree. The DNS engine, API routes, and their unit tests are copied through an explicit allowlist. Standalone routes, deployment files, public documentation, and public CI remain repository-owned because their URLs and operating assumptions differ from the hosted website.
+This public repository is maintained from the private stack127 application tree. The DNS engine, API routes, and their unit tests are copied through an explicit allowlist. Standalone routes, deployment files, public documentation, and public CI remain repository-owned because their URLs and operating assumptions differ from the hosted website.
 
-The synchronization command has a check mode so CI and maintainers can detect drift without overwriting repository-owned files. Read `docs/maintainers/syncing-with-version127.md` before publishing an update.
+The synchronization command has a check mode so CI and maintainers can detect drift without overwriting repository-owned files. Read `docs/maintainers/syncing-with-stack127.md` before publishing an update.
 
 ## SEO boundary
 

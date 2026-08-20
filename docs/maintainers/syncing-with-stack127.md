@@ -1,6 +1,6 @@
-# Synchronizing with Version127
+# Synchronizing with stack127
 
-The public `version127/dns-tools` repository is maintained from the private Version127 application repository. Its local source tree lives at `repos/dns-tools`.
+The public `stack127labs/dns-tools` repository is maintained from the private stack127 application repository. Its local source tree lives at `repos/dns-tools`.
 
 ## Ownership boundary
 
@@ -16,11 +16,11 @@ This is intentionally one-way. Do not run a blind directory copy in either direc
 
 ## Preparing an update
 
-From the private Version127 repository:
+From the private stack127 repository:
 
 ```bash
-npm run version127:dns-tools:sync
-npm run version127:dns-tools:sync-check
+npm run stack127:dns-tools:sync
+npm run stack127:dns-tools:sync-check
 npm --prefix repos/dns-tools run quality
 ```
 
@@ -28,8 +28,8 @@ Review the complete `repos/dns-tools` diff. Confirm that no environment files, c
 
 ## Publishing
 
-The public target is always `version127/dns-tools` on `main`. The private application remains under the maintainer's personal GitHub account.
+The public target is always `stack127labs/dns-tools` on `main`. The private application remains in `stack127labs/stack127`.
 
-The Version127 publishing script verifies the repository configuration, sync state, tracked-file boundary, and common secret patterns before creating a subtree commit for `repos/dns-tools` and pushing that commit to the public repository.
+The stack127 publishing script verifies the repository configuration, sync state, tracked-file boundary, and common secret patterns before creating a subtree commit for `repos/dns-tools` and pushing that commit to the public repository.
 
 Public releases should update `CHANGELOG.md` when behavior changes. A documentation-only synchronization does not require a version bump unless maintainers are preparing a tagged release.

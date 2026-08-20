@@ -2,7 +2,7 @@
 
 DNS Tools sends network requests on behalf of a visitor, so input validation and request bounds are part of the product rather than optional hardening.
 
-Please report security problems privately to `security@version127.com`. Include the affected route, a minimal reproduction, and the impact. Do not include real secrets or private DNS names.
+Please report security problems privately to `stack127@proton.me`. Include the affected route, a minimal reproduction, and the impact. Do not include real secrets or private DNS names.
 
 The current security boundary includes fixed public DNS-over-HTTPS endpoints, public-address checks before direct DNS connections, matching response IDs, bounded response sizes, timeouts, referral and alias limits, small request bodies, same-origin browser requests, and weighted in-memory rate limits.
 

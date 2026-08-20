@@ -2,7 +2,7 @@
 
 DNS Tools is a self-hostable collection for seeing what a domain is actually doing in DNS. It can look up records, follow the path from the root servers, compare a recent change, and inspect delegation, DNSSEC, SOA, and CAA configuration without turning the result into a vague health score.
 
-[Try the hosted tools](https://version127.com/dns-tools) · [API reference](docs/api.md) · [Self-hosting guide](docs/self-hosting.md) · [Tool documentation](docs/tools) · [Launch checklist](docs/launch-checklist.md) · [Changelog](CHANGELOG.md)
+[Try the hosted tools](https://stack127.com/dns-tools) · [API reference](docs/api.md) · [Self-hosting guide](docs/self-hosting.md) · [Tool documentation](docs/tools) · [Launch checklist](docs/launch-checklist.md) · [Changelog](CHANGELOG.md)
 
 ![DNS Lookup showing completed records for cloudflare.com](screenshots/dns-lookup.png)
 
@@ -23,7 +23,7 @@ DNS Tools is a self-hostable collection for seeing what a domain is actually doi
 The host needs outbound HTTPS and direct DNS access over UDP and TCP port 53.
 
 ```bash
-git clone https://github.com/version127/dns-tools.git
+git clone https://github.com/stack127labs/dns-tools.git
 cd dns-tools
 docker compose up --build
 ```
@@ -56,7 +56,7 @@ Copy `.env.example` to `.env.local` when you need to change a default.
 | `NEXT_PUBLIC_SITE_URL` | `http://localhost:1273` | Public base URL used for canonical URLs and the sitemap. |
 | `DNS_TOOLS_ALLOW_INDEXING` | `false` | Allows search indexing and sitemap entries when set to `true`. |
 
-Self-hosted copies default to `noindex` so a public test installation does not accidentally duplicate the hosted Version127 pages. Lookup URLs containing a submitted name remain `noindex`.
+Self-hosted copies default to `noindex` so a public test installation does not accidentally duplicate the hosted stack127 pages. Lookup URLs containing a submitted name remain `noindex`.
 
 ## How a check works
 
@@ -94,10 +94,10 @@ npm run quality
 
 The core DNS engine lives in `lib/dns`, the seven server routes live in `app/api/dns`, and the corresponding pages live in `app/(site)`. Each tool has matching documentation under `docs/tools/<tool>/` and page tests under `tests/pages/<tool>/`. Shared transport and repository checks stay under `tests/shared/`.
 
-Read [docs/architecture.md](docs/architecture.md) before changing transport or normalization behavior. Maintainers should also read [how this repository stays synchronized with Version127](docs/maintainers/syncing-with-version127.md).
+Read [docs/architecture.md](docs/architecture.md) before changing transport or normalization behavior. Maintainers should also read [how this repository stays synchronized with stack127](docs/maintainers/syncing-with-stack127.md).
 
 ## License and attribution
 
 DNS Tools is available under the [MIT License](LICENSE). It uses `dns-packet`, Namefi DNSSEC Audit, Lucide, Next.js, React, reviewed IANA root-server addresses, public DNS resolver services, and Team Cymru DNS data. Resolver and network services keep their own terms and privacy policies.
 
-Built by [Version127](https://version127.com).
+Built by [stack127](https://stack127.com).
